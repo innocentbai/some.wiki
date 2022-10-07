@@ -1,4 +1,3 @@
-Welcome to the some wiki!
 Need:
 	音乐家即兴创作、编曲的即时记录
 	音乐爱好者扒谱练习需要工具
