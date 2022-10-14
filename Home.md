@@ -1,3 +1,7 @@
+# 项目分析
+
+![mindmap](https://github.com/innocentbai/some/pic/mindmap.png)  
+
 # NABCD Model
 ***
 **Need:**  
